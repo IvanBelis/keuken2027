@@ -315,23 +315,20 @@
 
     .principles li { margin-bottom: 4px; }
 
-    /* 3-column comparison grid for corners */
+    /* 4-column comparison grid for corners (Huidig + A + B + C) */
     .corner-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
       align-items: stretch;
     }
 
-    @media (max-width: 1060px) {
+    @media (max-width: 1259px) {
       .corner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .corner-grid .card-before { grid-column: 1 / -1; }
-      .corner-grid .card-before .photo-frame { max-width: 440px; margin: 0 auto; }
     }
 
     @media (max-width: 720px) {
       .corner-grid { grid-template-columns: 1fr; }
-      .corner-grid .card-before .photo-frame { max-width: 100%; }
     }
 
     .card {
@@ -388,6 +385,7 @@
     .badge-before { background: rgba(43, 36, 30, 0.78); color: #FAF6F0; }
     .badge-augustijns { background: rgba(111, 82, 61, 0.92); color: #FAF6F0; }
     .badge-alt { background: rgba(74, 87, 73, 0.92); color: #FAF6F0; }
+    .badge-light { background: rgba(133, 108, 82, 0.92); color: #FAF6F0; }
 
     .card-content {
       padding: 18px 18px 20px;
@@ -553,6 +551,7 @@
 
     .sp-aug { background: #EFE6DC; color: #5B3E2B; }
     .sp-alt { background: #E4EBE2; color: #364A35; }
+    .sp-light { background: #EDE4D8; color: #5A4634; }
 
     /* Lightbox */
     .lightbox {
@@ -699,7 +698,7 @@
       <h1>Hoeken &amp; Afwerking rond het Augustijns-ontwerp</h1>
       <p class="subtitle">
         Het hoofdontwerp van de keuken ligt vast (Augustijns Keukens &amp; Interieur, referentie <strong>261401 – Belis Ivan</strong>).
-        Op deze pagina vergelijken we per gefotografeerde hoek twee concrete voorstellen — telkens één in de stijl van de nieuwe keuken en één eigentijds alternatief.
+        Op deze pagina vergelijken we per gefotografeerde hoek drie concrete voorstellen — telkens één in de stijl van de nieuwe keuken en twee complementaire alternatieven.
       </p>
 
       <div class="facts-bar">
@@ -710,8 +709,8 @@
         </div>
         <div class="fact">
           <div class="fact-label">Opdracht 1</div>
-          <div class="fact-value">2 hoeken × 2 voorstellen</div>
-          <div class="fact-note">Fotorealistische impressies op echte foto's</div>
+          <div class="fact-value">2 hoeken × 3 voorstellen</div>
+          <div class="fact-note">6 fotorealistische impressies op echte foto's</div>
         </div>
         <div class="fact">
           <div class="fact-label">Blijft behouden</div>
@@ -958,6 +957,51 @@
             </div>
           </div>
         </article>
+
+        <!-- 1C -->
+        <article class="card">
+          <div class="card-photo-wrap">
+            <div class="photo-frame" data-group="hoek1" data-index="3">
+              <img src="hoeken/hoek-1c-zand-spiegel.png" alt="Voorstel 1C Toon-op-toon Zand en Spiegel-nis">
+              <span class="badge badge-light">1C · Licht &amp; ruimtelijk</span>
+              <span class="zoom-hint">Vergroot</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div>
+              <h3>Toon-op-toon Zand &amp; Spiegel</h3>
+              <p class="card-subtitle">Zandkleurige radiator, haakjes &amp; spiegel</p>
+            </div>
+            <p class="card-text">
+              De radiator verdwijnt toon-op-toon in dezelfde matte zand-/leemkleur als de muur. Een ronde bronzen spiegel met zachte backlight en een smal sleutelplankje maken de achterdeurhoek licht en praktisch.
+            </p>
+            <div class="mini-swatches">
+              <span class="mini-chip"><span class="mini-dot" style="background: #DDD4C8;"></span>Zand/leem #DDD4C8</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #D8CEC1;"></span>Radiator #D8CEC1</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #9C7A4E;"></span>Brons #9C7A4E</span>
+            </div>
+            <div class="detail-block">
+              <h4>Belangrijkste ingrepen</h4>
+              <ul class="detail-list">
+                <li>Vlakke zandkleurige designradiator met bronzen beugel</li>
+                <li>Nis én rechtermuur mat zand/leem + beige schakelaars</li>
+                <li>Smal travertijn/eiken sleutelplankje met bronzen haakjes</li>
+                <li>Ronde bronzen spiegel met 2700K backlight</li>
+              </ul>
+            </div>
+            <div class="pros-cons">
+              <p><span class="pro-tag">+</span> Optisch ruimer en lichter; praktisch voor sleutels/handdoek.</p>
+              <p><span class="con-tag">–</span> Leidingen inslijpen nodig; klok verhuist naar elders.</p>
+            </div>
+            <div class="budget-row">
+              <div>
+                <div class="budget-label">Richtbudget</div>
+                <div class="budget-value">€ 1.350 – € 2.650</div>
+              </div>
+              <button class="btn-compare" type="button" data-open-group="hoek1" data-open-index="3">Vergelijk voor/na</button>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -1099,6 +1143,51 @@
             </div>
           </div>
         </article>
+
+        <!-- 2C -->
+        <article class="card">
+          <div class="card-photo-wrap">
+            <div class="photo-frame" data-group="hoek2" data-index="3">
+              <img src="hoeken/hoek-2c-salie-boog.png" alt="Voorstel 2C Zacht Salie, Boog-prikbord en Houten Jaloezieën">
+              <span class="badge badge-light">2C · Organisch &amp; fris</span>
+              <span class="zoom-hint">Vergroot</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div>
+              <h3>Zacht Salie &amp; Boog-prikbord</h3>
+              <p class="card-subtitle">Houten jaloezieën &amp; slank eiken meubeltje</p>
+            </div>
+            <p class="card-text">
+              Een boogvormig kurk-/linnen prikbord met bronzen rand verzacht de hoek tegen mat saliegroen. Warme houten jaloezieën en een slank eiken plantenmeubeltje zorgen voor extra lichtspel en opbergplek.
+            </p>
+            <div class="mini-swatches">
+              <span class="mini-chip"><span class="mini-dot" style="background: #9EA695;"></span>Salie #9EA695</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #8B6B4A;"></span>Eiken #8B6B4A</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #9C7A4E;"></span>Brons #9C7A4E</span>
+            </div>
+            <div class="detail-block">
+              <h4>Belangrijkste ingrepen</h4>
+              <ul class="detail-list">
+                <li>Warme 50 mm houten jaloezieën met stoffen ladderband</li>
+                <li>Hoekwand in zacht mat saliegroen (#9EA695)</li>
+                <li>Boogvormig prikbord (brons) + messing/opaal wandlampje</li>
+                <li>Slank open eiken plantenmeubeltje met schaaltje &amp; mand</li>
+              </ul>
+            </div>
+            <div class="pros-cons">
+              <p><span class="pro-tag">+</span> Organische vorm, regelbaar licht en extra opbergruimte.</p>
+              <p><span class="con-tag">–</span> Houten jaloezieën vragen iets vaker afstoffen.</p>
+            </div>
+            <div class="budget-row">
+              <div>
+                <div class="budget-label">Richtbudget</div>
+                <div class="budget-value">€ 750 – € 1.650</div>
+              </div>
+              <button class="btn-compare" type="button" data-open-group="hoek2" data-open-index="3">Vergelijk voor/na</button>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -1107,9 +1196,9 @@
       <div class="section-header">
         <div>
           <div class="section-kicker">Overzicht</div>
-          <h2>Alle 4 voorstellen vergeleken</h2>
+          <h2>Alle 6 voorstellen vergeleken</h2>
           <p class="section-desc">
-            Indicatieve richtprijzen voor België/Nederland (incl. btw). De voorstellen zijn ook los te combineren — bijvoorbeeld 1A met 2B, of beide in Augustijns-stijl (1A + 2A).
+            Indicatieve richtprijzen voor België/Nederland (incl. btw). De voorstellen zijn ook los te combineren — bijvoorbeeld 1A met 2C, of beide in Augustijns-stijl (1A + 2A).
           </p>
         </div>
       </div>
@@ -1144,6 +1233,14 @@
               <td><strong>€ 1.250 – € 2.550</strong></td>
             </tr>
             <tr>
+              <td><strong>1C · Toon-op-toon Zand &amp; Spiegel</strong></td>
+              <td><span class="style-pill sp-light">Licht &amp; ruimtelijk</span></td>
+              <td>Zandkleurige designradiator + spiegel + sleutelplankje</td>
+              <td>Mat zand/leem, brons, travertijn/licht eik, 2700K LED</td>
+              <td>Ruimtelijk &amp; praktisch aan de deur; leidingen inslijpen nodig</td>
+              <td><strong>€ 1.350 – € 2.650</strong></td>
+            </tr>
+            <tr>
               <td><strong>2A · Augustijns Familie- &amp; Groenhoek</strong></td>
               <td><span class="style-pill sp-aug">Augustijns-stijl</span></td>
               <td>Ingekaderd viltbord + zwevend plankje + linnen</td>
@@ -1158,6 +1255,14 @@
               <td>Gerookt eik latten, zwart vilt/staal, vouwgordijn, terracotta</td>
               <td>Betere akoestiek &amp; krasvast bord; latten af en toe afstoffen</td>
               <td><strong>€ 650 – € 1.450</strong></td>
+            </tr>
+            <tr>
+              <td><strong>2C · Zacht Salie &amp; Boog-prikbord</strong></td>
+              <td><span class="style-pill sp-light">Organisch &amp; fris</span></td>
+              <td>Boogvormig prikbord + eiken plantenmeubeltje</td>
+              <td>Saliegroen, eiken jaloezieën, brons, kurk/linnen</td>
+              <td>Extra opbergplek &amp; mooi lichtspel; jaloezieën afstoffen</td>
+              <td><strong>€ 750 – € 1.650</strong></td>
             </tr>
           </tbody>
         </table>
@@ -1218,6 +1323,11 @@
           label: 'Voorstel 1B',
           src: 'hoeken/hoek-1b-designradiator.png',
           caption: 'Hoek 1 — Voorstel 1B "Architecturale Designradiator": greige-taupe kalkverf, salie/olijfgrijs accent en slanke matzwarte designradiator.'
+        },
+        {
+          label: 'Voorstel 1C',
+          src: 'hoeken/hoek-1c-zand-spiegel.png',
+          caption: 'Hoek 1 — Voorstel 1C "Toon-op-toon Zand & Spiegel-nis": matte zand-/leemkleurige muren en radiator, sleutelplankje met bronzen haakjes en ronde spiegel met 2700K backlight.'
         }
       ],
       hoek2: [
@@ -1235,6 +1345,11 @@
           label: 'Voorstel 2B',
           src: 'hoeken/hoek-2b-akupanel.png',
           caption: 'Hoek 2 — Voorstel 2B "Botanisch Akupanel": zand/greige vouwgordijnen, vloer-tot-plafond lattenwand, matzwart stalen magneetbord en gelaagd groen.'
+        },
+        {
+          label: 'Voorstel 2C',
+          src: 'hoeken/hoek-2c-salie-boog.png',
+          caption: 'Hoek 2 — Voorstel 2C "Zacht Salie & Boog-prikbord": warme houten jaloezieën, saliegroene accentwand, boogvormig prikbord met bronzen rand en slank eiken plantenmeubeltje.'
         }
       ]
     };

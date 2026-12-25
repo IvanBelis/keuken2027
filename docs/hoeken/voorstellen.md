@@ -1,6 +1,6 @@
 # Opdracht 1 — Hoeken verfraaien (`hoeken/`)
 
-> Uitwerking van **2 voorstellen per hoek** op basis van de foto's in `../../hoeken/`, rekening houdend met het vaste keukenontwerp van **Augustijns Keukens & Interieur (`261401 – Belis Ivan`)** ([../../design_augustijns.md](../../design_augustijns.md)).
+> Uitwerking van **3 voorstellen per hoek** (6 in totaal) op basis van de foto's in `../../hoeken/`, rekening houdend met het vaste keukenontwerp van **Augustijns Keukens & Interieur (`261401 – Belis Ivan`)** ([../../design_augustijns.md](../../design_augustijns.md)).
 
 ## Vaste uitgangspunten (geldend voor alle voorstellen)
 
@@ -69,6 +69,33 @@
   - Kalkverf is iets gevoeliger voor spatten nabij een buitendeur (kies eventueel een matte, afwasbare kalkverfbeschermer).
 - **Globale kostenindicatie (BE/NL, incl. btw):** ca. **€ 1.250 – € 2.550** (designradiator € 450–950, loodgieter + inwerken leidingen € 350–750, kalkverf & schilderwerk € 250–450, wandlampje & schakelaarraam € 200–400).
 
+### Voorstel 1C — Toon-op-toon Zand & Spiegel-nis *(licht, ruimtelijk & praktisch)*
+
+| Huidige situatie | Impressie 1C |
+| :---: | :---: |
+| ![Hoek 1 — huidige situatie](hoek-1-voor.jpg) | ![Voorstel 1C — Toon-op-toon Zand & Spiegel-nis](hoek-1c-zand-spiegel.png) |
+
+- **Concept:** Licht, sereen en optisch ruimtevergrotend. De radiator verdwijnt toon-op-toon in dezelfde matte zandkleur als de muur, terwijl een ronde bronzen spiegel met zacht backlight daglicht extra diep de nis in brengt en een smal sleutelplankje met haakjes een praktische achterdeurfunctie geeft.
+- **Kleuren & materialen:**
+  - Wand nis + rechtermuur (voorheen blauwgroen): mat **zand / leem** (`#DDD4C8`)
+  - Designradiator: vlakke, slanke verticale plaat in **mat zand / kasjmier** (`#D8CEC1`), verborgen leidingen, subtiele **geborsteld bronzen beugel**
+  - Sleutelplankje & haakjes: **licht travertijn of licht eik** met geborsteld bronzen haakjes
+  - Schakelaars: modern verticaal 3-voudig **mat warm beige / champagne** afdekraam
+  - Spiegel & licht: **ronde spiegel met ultradunne geborsteld bronzen rand** en indirecte **`2700K` LED-backlight**
+- **Concrete ingrepen:**
+  1. Inwerken van de radiatorleidingen en plaatsen van een vlakke verticale designradiator in matte zandkleur.
+  2. Schilderen van nis én rechtermuur in mat `#DDD4C8`.
+  3. Vervangen van het 3-voudige schakelaarraam door mat warm beige/champagne.
+  4. Plaatsen van een smal sleutel-/aflegplankje met bronzen haakjes net boven de radiator en hoog op de wand een ronde spiegel met zachte `2700K` backlight.
+- **Voordelen:**
+  - Maakt de smalle nis optisch ruimer en lichter door de toon-op-toon radiator en spiegelreflectie.
+  - Extra praktisch bij de achterdeur (sleutels, handdoek, snelle blik in de spiegel).
+  - Volledig warmterendement en tijdloze, rustige uitstraling.
+- **Aandachtspunten / nadelen:**
+  - Vereist loodgieterij en slijp-/pleisterwerk om de leidingen weg te werken.
+  - Vervangt de wandklok in deze hoek door een spiegel (klok kan elders in de keuken een plek krijgen).
+- **Globale kostenindicatie (BE/NL, incl. btw):** ca. **€ 1.350 – € 2.650** (vlakke zandkleurige designradiator € 500–1.050, loodgieter + inwerken leidingen € 350–750, schilderwerk € 150–300, bronzen spiegel met LED-backlight € 200–350, sleutelplankje/haakjes + schakelaarraam € 150–200).
+
 ---
 
 ## Hoek 2 — Planten- & prikbordhoek bij het schuifraam
@@ -132,6 +159,33 @@
   - Zorg voor een nette zaagsnede en aansluiting rond de bestaande witte deurlijst en lichtschakelaar.
 - **Globale kostenindicatie (BE/NL, incl. btw):** ca. **€ 650 – € 1.450** (akupanel 1 paneel + montage € 160–320, vouwgordijn € 220–550, stalen magneetbord € 90–190, wandspotje & schakelaarraam € 80–160, potten/planten/verf € 100–230).
 
+### Voorstel 2C — Zacht Salie, Boog-prikbord & Houten Jaloezieën *(organisch, fris & opbergruimte)*
+
+| Huidige situatie | Impressie 2C |
+| :---: | :---: |
+| ![Hoek 2 — huidige situatie](hoek-2-voor.jpg) | ![Voorstel 2C — Zacht Salie, Boog-prikbord & Houten Jaloezieën](hoek-2c-salie-boog.png) |
+
+- **Concept:** Zachte organische vormen, een fris saliegroen wandaccent en een warm lichtspel door houten jaloezieën. Het smalle open eiken meubeltje onderaan combineert planten met een handig schaaltje en mandje voor post en losse spullen.
+- **Kleuren & materialen:**
+  - Accentwand: mat **zacht saliegroen / olijfgrijs** (`#9EA695`)
+  - Raamdecoratie: **50 mm houten jaloezieën** (midden-/gerookt eik met zandkleurig stoffen ladderband)
+  - Notitie-/prikbord: **boogvormig (arched) prik-/magneetbord** in fijn naturel kurk/linnen met slanke **geborsteld bronzen rand**
+  - Verlichting: compact **wandlampje in mat messing/brons** met klein opaal glazen bolletje (`2700K`)
+  - Meubeltje & accenten: **slank open warm eiken planten- & opbergmeubeltje** (2 niveaus op ranke pootjes), matte zandkleurige pot, klein schaaltje en gevlochten mand
+- **Concrete ingrepen:**
+  1. Vervangen van de donkergrijze verticale lamellen door warme 50 mm houten jaloezieën met stoffen ladderband.
+  2. Schilderen van de smalle hoekwand in zacht mat saliegroen (`#9EA695`).
+  3. Ophangen van het boogvormige prik-/magneetbord met minimalistische maandkalender, enkele kaartjes en het messing/opaal wandlampje.
+  4. Plaatsen van het slanke open eiken plantenmeubeltje met twee planten, post-/sleutelschaaltje en mandje; lichtschakelaar links blijft vrij en krijgt een mat warm-beige afdekraam.
+- **Voordelen:**
+  - Organische boogvorm doorbreekt de vele rechte lijnen van deurlijst en schuifraam.
+  - Extra opbergplek (schaaltje + mandje) zonder dat het meubeltje lomp oogt.
+  - Houten jaloezieën geven prachtig regelbaar daglicht en sluiten mooi aan bij het donkerhouten kozijn.
+- **Aandachtspunten / nadelen:**
+  - 50 mm houten jaloezieën vangen wat meer stof dan verticale linnen gordijnen.
+  - Controleer de diepte van het plantenmeubeltje zodat het niet uitsteekt voor de doorgang.
+- **Globale kostenindicatie (BE/NL, incl. btw):** ca. **€ 750 – € 1.650** (houten jaloezieën € 280–650, schilderwerk salie € 80–150, boogvormig prik-/magneetbord € 120–260, slank eiken plantenmeubeltje € 150–350, messing wandlampje & schakelaarraam € 80–160, potten/mand € 40–80).
+
 ---
 
 ## Snel vergelijken
@@ -140,5 +194,7 @@
 | :--- | :--- | :--- | :--- | :---: |
 | **1A — Augustijns Warmte-nis** | In Augustijns-stijl | Maatwerk radiatorombouw + plankje | Gerookt eik/notelaar, travertijn, kasjmier | € 950 – € 1.850 |
 | **1B — Architecturale Designradiator** | Eigentijds alternatief | Verticale zwarte designradiator | Kalkverf greige, salie, matzwart staal | € 1.250 – € 2.550 |
+| **1C — Toon-op-toon Zand & Spiegel-nis** | Licht & ruimtelijk | Zandkleurige radiator + spiegel + haakjes | Mat zand/leem, brons, travertijn/licht eik | € 1.350 – € 2.650 |
 | **2A — Augustijns Familie- & Groenhoek** | In Augustijns-stijl | Ingekaderd viltbord + plankje + linnen | Zandbeige linnen, vilt, notelaar, travertijn | € 650 – € 1.550 |
 | **2B — Botanisch Akupanel** | Sfeervol alternatief | Akupanel + stalen magneetbord | Houten lattenwand, zwart staal, terracotta | € 650 – € 1.450 |
+| **2C — Zacht Salie & Boog-prikbord** | Organisch & fris | Boog-prikbord + eiken meubeltje + jaloezieën | Salie, eiken jaloezieën, brons, kurk/linnen | € 750 – € 1.650 |

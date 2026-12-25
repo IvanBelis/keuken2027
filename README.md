@@ -48,16 +48,18 @@ De resultaten (HTML-overzichtspagina en foto-impressies) worden voorbereid om te
 
 ## Opdracht 1 — Hoeken verfraaien (`hoeken/`)
 
-Voor elke gefotografeerde hoek zijn **2 voorstellen** uitgewerkt (telkens één in de stijl van Augustijns en één eigentijds alternatief), met een fotorealistische impressie gebaseerd op de echte foto.
+Voor elke gefotografeerde hoek zijn **3 voorstellen** uitgewerkt (in totaal 6 voorstellen, waaronder telkens één in de stijl van Augustijns en twee complementaire alternatieven), met een fotorealistische impressie gebaseerd op de echte foto.
 
 ### Hoek 1 — Radiatorhoek bij buitendeur (`hoeken/20261225_115631.jpg`)
 - **Uitgangspunt:** Radiator blijft functioneel behouden, maar mag netjes weggewerkt worden (ombouw) of vervangen worden door een designradiator.
-- **Voorstel 1A — Augustijns Warmte-nis:** Warme kasjmier/zandbeige muren, maatwerk radiatorombouw in verticaal gerookt eik/notelaar met afgeronde hoek en travertijn bovenblad, modern 3-voudig schakelaarraam, zwevend houten plankje met indirect `2700K` licht en ronde zwart-gouden klok.
-- **Voorstel 1B — Architecturale Designradiator & Salie-contrast:** Minerale greige-taupe kalkverf in de nis met olijfgrijs/salie op de linkermuur, slanke verticale matzwarte designradiator zonder zichtbare buizen, matzwart schakelaarraam, minimalistische klok en zwart-bronzen wandlampje met strijklicht.
+- **Voorstel 1A — Augustijns Warmte-nis:** Warme kasjmier/zandbeige muren, maatwerk radiatorombouw in verticaal gerookt eik/notelaar met afgeronde hoek en travertijn bovenblad, matzwart 3-voudig schakelaarraam, zwevend houten plankje met indirect `2700K` licht en ronde zwart-gouden klok.
+- **Voorstel 1B — Architecturale Designradiator & Salie-contrast:** Minerale greige-taupe kalkverf in de nis met olijfgrijs/salie op de linkermuur (rechterzijde foto), slanke verticale matzwarte designradiator met bronzen beugel zonder zichtbare buizen, matzwart schakelaarraam, minimalistische klok en zwart-bronzen wandlampje met strijklicht.
+- **Voorstel 1C — Toon-op-toon Zand & Spiegel-nis:** Rustige matte zand-/leemkleurige muren, vlakke verticale designradiator toon-op-toon in mat zand/kasjmier met bronzen beugel en verborgen leidingen, smal travertijn/eiken sleutelplankje met bronzen haakjes en ronde bronzen spiegel met indirecte `2700K` backlight.
 
 ### Hoek 2 — Planten- & prikbordhoek bij schuifraam (`hoeken/20261225_115640.jpg`)
 - **Uitgangspunt:** Stijlvol alternatief voor prikbord en kalender én plek voor planten/decoratie behouden.
-- **Voorstel 2A — Augustijns Familie- & Groenhoek:** Luchtige zandbeige linnen inbetween-gordijnen i.p.v. lamellen, warm kasjmier/zandbeige muur, maatwerk prik-/magneetpaneel in zandkleurig vilt met donkerhouten kader, zwevend houten plankje met `2700K` LED-strip erboven/eronder, en twee matte travertijn bloempotten op donkerhouten standaardjes.
+- **Voorstel 2A — Augustijns Familie- & Groenhoek:** Luchtige zandbeige linnen inbetween-gordijnen i.p.v. lamellen, warm kasjmier/zandbeige muur, maatwerk prik-/magneetpaneel in zandkleurig vilt met donkerhouten kader, zwevend houten plankje met `2700K` LED-strip boven de schakelaar, en twee matte travertijn bloempotten op donkerhouten standaardjes.
 - **Voorstel 2B — Botanisch Akupanel & Zwart-Stalen Notitiehoek:** Warme zand/greige vouwgordijnen, kamerhoog verticaal gerookt eik akupanel op donker vilt, matzwart stalen magneetbord met smal opbergricheltje, sculpturale vloerplant en wandgemonteerde hangplant met richtbaar zwart wandspotje.
+- **Voorstel 2C — Zacht Salie, Boog-prikbord & Houten Jaloezieën:** Warme 50 mm houten jaloezieën met stoffen ladderband, zachte matte saliegroene accentwand, verticaal boogvormig prik-/magneetbord met dunne bronzen rand, messing wandlampje met opaal bolletje en slank open eiken planten- & opbergmeubeltje.
 
 Bekijk alle voorstellen visueel naast de huidige situatie in [docs/index.html](docs/index.html).
