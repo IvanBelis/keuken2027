@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keukenverbouwing 2027 — Details &amp; Hoeken</title>
+  <style>
+    :root {
+      --bg: #F3EDE5;
+      --bg-soft: #EAE2D7;
+      --card: #FFFFFF;
+      --ink: #2B241E;
+      --ink-muted: #665B50;
+      --border: #DDD3C5;
+      --wood: #6F523D;
+      --wood-light: #85634A;
+      --cashmere: #DDD3C5;
+      --stone: #CFC5B7;
+      --black: #1F1F1F;
+      --sage: #8F9687;
+      --terracotta: #B26B4D;
+      --glow: #F3C98B;
+      --shadow: 0 10px 30px rgba(43, 36, 30, 0.08);
+      --shadow-lg: 0 20px 52px rgba(43, 36, 30, 0.16);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--wood); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+
+    .container {
+      max-width: 1420px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #EAE2D7 0%, #FAF6F0 55%, #E3DCD2 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 38px 0 30px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--wood);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(28px, 3.8vw, 44px);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      max-width: 820px;
+      font-size: 15.5px;
+      color: var(--ink-muted);
+    }
+
+    .facts-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .fact {
+      background: rgba(255, 255, 255, 0.84);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 15px;
+    }
+
+    .fact-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .fact-value {
+      font-size: 15px;
+      font-weight: 700;
+      margin-top: 3px;
+    }
+
+    .fact-note {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    .pill:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(43, 36, 30, 0.08);
+      background: #FAF6F0;
+    }
+
+    .pill-dark {
+      background: var(--black);
+      border-color: var(--black);
+      color: #FAF6F0;
+    }
+
+    .pill-dark:hover {
+      background: #362E27;
+      border-color: #362E27;
+      color: #FFFFFF;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      border: 1px solid rgba(43, 36, 30, 0.15);
+    }
+
+    main { padding: 36px 0 64px; }
+
+    section {
+      margin-bottom: 52px;
+      scroll-margin-top: 20px;
+    }
+
+    .section-header {
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .section-kicker {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--wood);
+      margin-bottom: 4px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(22px, 2.5vw, 29px);
+      letter-spacing: -0.015em;
+    }
+
+    .section-desc {
+      margin: 6px 0 0;
+      max-width: 780px;
+      color: var(--ink-muted);
+      font-size: 14.5px;
+    }
+
+    /* Style reference card */
+    .style-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    }
+
+    @media (max-width: 960px) {
+      .style-card { grid-template-columns: 1fr; }
+    }
+
+    .style-image-wrap {
+      background: #E5DDD0;
+      position: relative;
+      cursor: zoom-in;
+      overflow: hidden;
+    }
+
+    .style-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .style-image-wrap:hover img { transform: scale(1.02); }
+
+    .zoom-hint {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      background: rgba(31, 31, 31, 0.72);
+      color: #FAF6F0;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+      pointer-events: none;
+    }
+
+    .style-body {
+      padding: 26px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .style-body h3 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .style-body p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+    }
+
+    .swatch {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #FAF6F0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+
+    .swatch-color {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      flex-shrink: 0;
+      border: 1px solid rgba(43, 36, 30, 0.14);
+    }
+
+    .swatch-text {
+      min-width: 0;
+      line-height: 1.25;
+    }
+
+    .swatch-name {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .swatch-hex {
+      font-size: 11px;
+      color: var(--ink-muted);
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    .principles {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    .principles li { margin-bottom: 4px; }
+
+    /* 3-column comparison grid for corners */
+    .corner-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 1060px) {
+      .corner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .corner-grid .card-before { grid-column: 1 / -1; }
+      .corner-grid .card-before .photo-frame { max-width: 440px; margin: 0 auto; }
+    }
+
+    @media (max-width: 720px) {
+      .corner-grid { grid-template-columns: 1fr; }
+      .corner-grid .card-before .photo-frame { max-width: 100%; }
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-before {
+      background: #FAF7F2;
+    }
+
+    .card-photo-wrap {
+      padding: 14px 14px 0;
+    }
+
+    .photo-frame {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      background: var(--bg-soft);
+      cursor: zoom-in;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .photo-frame:hover img { transform: scale(1.025); }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 5px 10px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .badge-before { background: rgba(43, 36, 30, 0.78); color: #FAF6F0; }
+    .badge-augustijns { background: rgba(111, 82, 61, 0.92); color: #FAF6F0; }
+    .badge-alt { background: rgba(74, 87, 73, 0.92); color: #FAF6F0; }
+
+    .card-content {
+      padding: 18px 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .card-content h3 {
+      margin: 0;
+      font-size: 18.5px;
+      letter-spacing: -0.01em;
+    }
+
+    .card-subtitle {
+      margin: -6px 0 0;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .card-text {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    .mini-swatches {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .mini-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      background: #FAF6F0;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 9px 3px 5px;
+    }
+
+    .mini-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 1px solid rgba(43, 36, 30, 0.15);
+    }
+
+    .detail-block h4 {
+      margin: 0 0 5px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    .detail-list {
+      margin: 0;
+      padding-left: 17px;
+      font-size: 13px;
+      color: var(--ink);
+    }
+
+    .detail-list li { margin-bottom: 3px; }
+
+    .pros-cons {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+      background: #FAF6F0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+    }
+
+    .pros-cons p { margin: 0; }
+    .pro-tag { font-weight: 700; color: #3B5439; }
+    .con-tag { font-weight: 700; color: #8A4F36; }
+
+    .budget-row {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .budget-label {
+      color: var(--ink-muted);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 600;
+    }
+
+    .budget-value {
+      font-weight: 700;
+      color: var(--wood);
+    }
+
+    .btn-compare {
+      padding: 6px 11px;
+      border-radius: 8px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .btn-compare:hover { background: #E1D6C8; }
+
+    /* Comparison table */
+    .table-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 720px;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: #FAF6F0;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .style-pill {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .sp-aug { background: #EFE6DC; color: #5B3E2B; }
+    .sp-alt { background: #E4EBE2; color: #364A35; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 20, 16, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 20px;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lb-dialog {
+      position: relative;
+      max-width: 1100px;
+      width: 100%;
+      max-height: 94vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lb-topbar {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      color: #FAF6F0;
+    }
+
+    .lb-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .lb-tab {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #FAF6F0;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .lb-tab.active {
+      background: #FAF6F0;
+      color: var(--ink);
+      border-color: #FAF6F0;
+    }
+
+    .lb-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #FFFFFF;
+      font-size: 20px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lb-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 220px;
+    }
+
+    .lb-stage img {
+      max-width: 100%;
+      max-height: 76vh;
+      border-radius: 12px;
+      box-shadow: var(--shadow-lg);
+      object-fit: contain;
+    }
+
+    .lb-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(31, 31, 31, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #FFFFFF;
+      font-size: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lb-nav:hover { background: rgba(31, 31, 31, 0.92); }
+    .lb-prev { left: 8px; }
+    .lb-next { right: 8px; }
+
+    .lb-caption {
+      color: #EAE2D7;
+      font-size: 13.5px;
+      text-align: center;
+      max-width: 760px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 42px;
+      color: var(--ink-muted);
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="eyebrow">Keukenverbouwing 2027 · Detailuitwerking</div>
+      <h1>Hoeken &amp; Afwerking rond het Augustijns-ontwerp</h1>
+      <p class="subtitle">
+        Het hoofdontwerp van de keuken ligt vast (Augustijns Keukens &amp; Interieur, referentie <strong>261401 – Belis Ivan</strong>).
+        Op deze pagina vergelijken we per gefotografeerde hoek twee concrete voorstellen — telkens één in de stijl van de nieuwe keuken en één eigentijds alternatief.
+      </p>
+
+      <div class="facts-bar">
+        <div class="fact">
+          <div class="fact-label">Stijlreferentie</div>
+          <div class="fact-value">Augustijns 261401</div>
+          <div class="fact-note">Gerookt eik/notelaar, kasjmier &amp; travertijn</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Opdracht 1</div>
+          <div class="fact-value">2 hoeken × 2 voorstellen</div>
+          <div class="fact-note">Fotorealistische impressies op echte foto's</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Blijft behouden</div>
+          <div class="fact-value">Vloer, kozijnen &amp; witte lijsten</div>
+          <div class="fact-note">Grijze tegelvloer + plint en donkerhouten schrijnwerk</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Aanpasbaar</div>
+          <div class="fact-value">Kleur, lamellen &amp; radiator</div>
+          <div class="fact-note">Ombouw of designradiator, prikbord &amp; verlichting</div>
+        </div>
+      </div>
+
+      <nav class="quick-nav" aria-label="Snelle navigatie">
+        <a class="pill pill-dark" href="#stijl">
+          <span class="dot" style="background: #6F523D;"></span> Stijlreferentie
+        </a>
+        <a class="pill" href="#hoek-1">
+          <span class="dot" style="background: #CFC5B7;"></span> Hoek 1 · Radiatorhoek
+        </a>
+        <a class="pill" href="#hoek-2">
+          <span class="dot" style="background: #8F9687;"></span> Hoek 2 · Planten &amp; prikbord
+        </a>
+        <a class="pill" href="#vergelijking">
+          Vergelijkingstabel
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- STIJLREFERENTIE -->
+    <section id="stijl">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Uitgangspunt</div>
+          <h2>Stijlreferentie — Augustijns Keukens &amp; Interieur</h2>
+          <p class="section-desc">
+            Warm minimalistisch / hedendaags Belgisch met subtiele Japandi-invloed. Rustige, matte vlakken en verticale houtnerf zorgen voor warmte zonder spierwit.
+          </p>
+        </div>
+      </div>
+
+      <div class="style-card">
+        <div class="style-image-wrap" data-group="stijl" data-index="0">
+          <img src="assets/design_augustijns.jpg" alt="Goedgekeurd keukenontwerp Augustijns Keukens 261401">
+          <span class="zoom-hint">Klik om te vergroten</span>
+        </div>
+        <div class="style-body">
+          <div>
+            <h3>Kleuren- &amp; materialenpalet</h3>
+            <p>Referentie voor alle voorstellen in Augustijns-stijl (volledige fiche in <code>design_augustijns.md</code>).</p>
+          </div>
+          <div class="swatch-grid">
+            <div class="swatch">
+              <span class="swatch-color" style="background: #6F523D;"></span>
+              <div class="swatch-text">
+                <div class="swatch-name">Gerookt eik / notelaar</div>
+                <div class="swatch-hex">#6F523D</div>
+              </div>
+            </div>
+            <div class="swatch">
+              <span class="swatch-color" style="background: #DDD3C5;"></span>
+              <div class="swatch-text">
+                <div class="swatch-name">Mat kasjmier / beige</div>
+                <div class="swatch-hex">#DDD3C5</div>
+              </div>
+            </div>
+            <div class="swatch">
+              <span class="swatch-color" style="background: #CFC5B7;"></span>
+              <div class="swatch-text">
+                <div class="swatch-name">Licht travertijn / steen</div>
+                <div class="swatch-hex">#CFC5B7</div>
+              </div>
+            </div>
+            <div class="swatch">
+              <span class="swatch-color" style="background: #1F1F1F;"></span>
+              <div class="swatch-text">
+                <div class="swatch-name">Mat zwart accent</div>
+                <div class="swatch-hex">#1F1F1F</div>
+              </div>
+            </div>
+            <div class="swatch">
+              <span class="swatch-color" style="background: #F3C98B;"></span>
+              <div class="swatch-text">
+                <div class="swatch-name">LED-strijklicht 2700K</div>
+                <div class="swatch-hex">#F3C98B</div>
+              </div>
+            </div>
+            <div class="swatch">
+              <span class="swatch-color" style="background: #EAE2D7;"></span>
+              <div class="swatch-text">
+                <div class="swatch-name">Zand- / greige-wit</div>
+                <div class="swatch-hex">#EAE2D7</div>
+              </div>
+            </div>
+          </div>
+          <ul class="principles">
+            <li><strong>Verticale houtnerf:</strong> rust en hoogtegevoel bij kasten, eiland en accenten.</li>
+            <li><strong>Afgeronde hoeken:</strong> verzachten het lijnenspel in looplijnen.</li>
+            <li><strong>Spaarzame open accenten:</strong> liever 1–2 rustige planken dan volle rekken.</li>
+            <li><strong>Tactiele matheid &amp; indirect licht:</strong> geen hoogglans, wel warm 2700K strijklicht.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOEK 1 -->
+    <section id="hoek-1">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Hoek 1 · Buitendeur &amp; radiator</div>
+          <h2>Radiatorhoek verfraaien</h2>
+          <p class="section-desc">
+            De donkerhouten buitendeur (links), grijze vloertegels met plint en witte deurlijst (rechts) blijven behouden.
+            De radiator blijft functioneel aanwezig, weggewerkt in een maatwerk ombouw of vervangen door een slanke designradiator.
+          </p>
+        </div>
+      </div>
+
+      <div class="corner-grid">
+        <!-- Huidig -->
+        <article class="card card-before">
+          <div class="card-photo-wrap">
+            <div class="photo-frame" data-group="hoek1" data-index="0">
+              <img src="hoeken/hoek-1-voor.jpg" alt="Hoek 1 huidige situatie met witte radiator en klok">
+              <span class="badge badge-before">Huidige situatie</span>
+              <span class="zoom-hint">Vergroot</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div>
+              <h3>Bestaande radiatorhoek</h3>
+              <p class="card-subtitle">Referentiefoto (staand, gecorrigeerd)</p>
+            </div>
+            <p class="card-text">
+              Klassieke witte paneelradiator met zichtbare verzinkte leidingen, crèmekleurig 3-voudig schakelaarraam, ronde zwart-gouden klok en blauwgroene zijmuur rechts van de deurlijst.
+            </p>
+            <div class="detail-block">
+              <h4>Blijft vast</h4>
+              <ul class="detail-list">
+                <li>Donkerhouten glazen buitendeur met tuin-/terraszicht</li>
+                <li>Grijze vloertegels met tegelplint</li>
+                <li>Witte verticale deurlijst rechts</li>
+              </ul>
+            </div>
+            <div class="budget-row">
+              <div>
+                <div class="budget-label">Vergelijken</div>
+                <div class="budget-value">Voor &amp; na</div>
+              </div>
+              <button class="btn-compare" type="button" data-open-group="hoek1" data-open-index="0">Open in viewer</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 1A -->
+        <article class="card">
+          <div class="card-photo-wrap">
+            <div class="photo-frame" data-group="hoek1" data-index="1">
+              <img src="hoeken/hoek-1a-augustijns.png" alt="Voorstel 1A Augustijns Warmte-nis met houten radiatorombouw">
+              <span class="badge badge-augustijns">1A · Augustijns-stijl</span>
+              <span class="zoom-hint">Vergroot</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div>
+              <h3>Augustijns Warmte-nis</h3>
+              <p class="card-subtitle">Maatwerk lattenombouw met afgeronde hoek</p>
+            </div>
+            <p class="card-text">
+              Radiator en buizen verdwijnen volledig in een warme verticaal gelatte ombouw (gerookt eik/notelaar) met zacht afgeronde voorhoek en licht travertijn bovenblad — een directe echo van het kookeiland.
+            </p>
+            <div class="mini-swatches">
+              <span class="mini-chip"><span class="mini-dot" style="background: #E5DDD0;"></span>Kasjmier #E5DDD0</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #6F523D;"></span>Notelaar #6F523D</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #CFC5B7;"></span>Travertijn #CFC5B7</span>
+            </div>
+            <div class="detail-block">
+              <h4>Belangrijkste ingrepen</h4>
+              <ul class="detail-list">
+                <li>Nis én rechtermuur mat kasjmier/zandbeige</li>
+                <li>Ventilerende radiatorombouw met uitneembaar front</li>
+                <li>Modern 3-voudig schakelaarraam (zelfde positie)</li>
+                <li>Zwevend houten plankje met 2700K LED-strijklicht &amp; zwarte klok</li>
+              </ul>
+            </div>
+            <div class="pros-cons">
+              <p><span class="pro-tag">+</span> Naadloos geheel met de keuken; geen loodgieterij of breekwerk nodig.</p>
+              <p><span class="con-tag">–</span> Licht minder direct stralingsrendement; vraagt goede ventilatiesleuven.</p>
+            </div>
+            <div class="budget-row">
+              <div>
+                <div class="budget-label">Richtbudget</div>
+                <div class="budget-value">€ 950 – € 1.850</div>
+              </div>
+              <button class="btn-compare" type="button" data-open-group="hoek1" data-open-index="1">Vergelijk voor/na</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 1B -->
+        <article class="card">
+          <div class="card-photo-wrap">
+            <div class="photo-frame" data-group="hoek1" data-index="2">
+              <img src="hoeken/hoek-1b-designradiator.png" alt="Voorstel 1B Architecturale designradiator met salie-contrast">
+              <span class="badge badge-alt">1B · Eigentijds alternatief</span>
+              <span class="zoom-hint">Vergroot</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div>
+              <h3>Architecturale Designradiator</h3>
+              <p class="card-subtitle">Kalkverf greige-taupe &amp; salie-contrast</p>
+            </div>
+            <p class="card-text">
+              Een slanke, verticale matzwarte designradiator zonder zichtbare leidingen wordt een minimalistisch object tegen tactiele kalkverf, geflankeerd door een rustig olijfgrijs/salie accent op de rechtermuur.
+            </p>
+            <div class="mini-swatches">
+              <span class="mini-chip"><span class="mini-dot" style="background: #D4C9BC;"></span>Kalkverf #D4C9BC</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #8F9687;"></span>Salie #8F9687</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #1F1F1F;"></span>Matzwart #1F1F1F</span>
+            </div>
+            <div class="detail-block">
+              <h4>Belangrijkste ingrepen</h4>
+              <ul class="detail-list">
+                <li>Verticale matzwarte designradiator met ingewerkte leidingen</li>
+                <li>Minerale kalkverf in de nis + olijfgrijs/salie op rechtermuur</li>
+                <li>Matzwart 3-voudig schakelaarraam</li>
+                <li>Klok + slank zwart-bronzen wandlampje (2700K)</li>
+              </ul>
+            </div>
+            <div class="pros-cons">
+              <p><span class="pro-tag">+</span> Maximaal warmterendement, heel ruimtelijk en onderhoudsvriendelijk.</p>
+              <p><span class="con-tag">–</span> Vereist loodgieterij en slijp-/pleisterwerk voor de buizen.</p>
+            </div>
+            <div class="budget-row">
+              <div>
+                <div class="budget-label">Richtbudget</div>
+                <div class="budget-value">€ 1.250 – € 2.550</div>
+              </div>
+              <button class="btn-compare" type="button" data-open-group="hoek1" data-open-index="2">Vergelijk voor/na</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOEK 2 -->
+    <section id="hoek-2">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Hoek 2 · Schuifraam, prikbord &amp; planten</div>
+          <h2>Planten- &amp; notitiehoek verfraaien</h2>
+          <p class="section-desc">
+            De witte doorgangslijst (links), grijze vloertegels met plint en het donkerhouten schuifraam (rechts) blijven behouden.
+            Beide voorstellen bieden een stijlvol alternatief voor het prikbord, de kalender en het plantenrekje, inclusief vernieuwde raamdecoratie.
+          </p>
+        </div>
+      </div>
+
+      <div class="corner-grid">
+        <!-- Huidig -->
+        <article class="card card-before">
+          <div class="card-photo-wrap">
+            <div class="photo-frame" data-group="hoek2" data-index="0">
+              <img src="hoeken/hoek-2-voor.jpg" alt="Hoek 2 huidige situatie met kurken prikbord, plantenrek en lamellen">
+              <span class="badge badge-before">Huidige situatie</span>
+              <span class="zoom-hint">Vergroot</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div>
+              <h3>Bestaande prikbordhoek</h3>
+              <p class="card-subtitle">Referentiefoto (staand, gecorrigeerd)</p>
+            </div>
+            <p class="card-text">
+              Kurken prikbord met schelpenlijst, losse bloemenkalender voor de schakelaar, groen smeedijzeren plantenrekje op de vloer en donkergrijze verticale lamellen voor het donkerhouten schuifraam.
+            </p>
+            <div class="detail-block">
+              <h4>Blijft vast</h4>
+              <ul class="detail-list">
+                <li>Witte verticale doorgangslijst links (met doorkijk)</li>
+                <li>Grijze vloertegels met tegelplint</li>
+                <li>Donkerhouten schuifraam rechts</li>
+              </ul>
+            </div>
+            <div class="budget-row">
+              <div>
+                <div class="budget-label">Vergelijken</div>
+                <div class="budget-value">Voor &amp; na</div>
+              </div>
+              <button class="btn-compare" type="button" data-open-group="hoek2" data-open-index="0">Open in viewer</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2A -->
+        <article class="card">
+          <div class="card-photo-wrap">
+            <div class="photo-frame" data-group="hoek2" data-index="1">
+              <img src="hoeken/hoek-2a-augustijns.png" alt="Voorstel 2A Augustijns Familie- en Groenhoek met linnen gordijnen en viltbord">
+              <span class="badge badge-augustijns">2A · Augustijns-stijl</span>
+              <span class="zoom-hint">Vergroot</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div>
+              <h3>Augustijns Familie- &amp; Groenhoek</h3>
+              <p class="card-subtitle">Ingekaderd viltbord, plankje &amp; zandbeige linnen</p>
+            </div>
+            <p class="card-text">
+              Luchtige zandbeige linnen gordijnen vervangen de harde lamellen. Een strak in notelaar ingekaderd viltbord houdt kaartjes en kalender rustig samen boven een zwevend plankje en travertijn bloempotten.
+            </p>
+            <div class="mini-swatches">
+              <span class="mini-chip"><span class="mini-dot" style="background: #E5DDD0;"></span>Linnen #E5DDD0</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #6F523D;"></span>Notelaar #6F523D</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #CFC5B7;"></span>Travertijn #CFC5B7</span>
+            </div>
+            <div class="detail-block">
+              <h4>Belangrijkste ingrepen</h4>
+              <ul class="detail-list">
+                <li>Kamerhoge zandbeige linnen inbetween-gordijnen</li>
+                <li>Maatwerk prik-/magneetpaneel in vilt met houten kader</li>
+                <li>Zwevend notelaar plankje met 2700K LED boven schakelaar</li>
+                <li>Twee travertijn potten op slanke houten standaardjes</li>
+              </ul>
+            </div>
+            <div class="pros-cons">
+              <p><span class="pro-tag">+</span> Rustige eenheid met de keuken; schakelaar blijft goed bereikbaar.</p>
+              <p><span class="con-tag">–</span> Linnen gordijnen vragen maatwerkconfectie over de pui.</p>
+            </div>
+            <div class="budget-row">
+              <div>
+                <div class="budget-label">Richtbudget</div>
+                <div class="budget-value">€ 650 – € 1.550</div>
+              </div>
+              <button class="btn-compare" type="button" data-open-group="hoek2" data-open-index="1">Vergelijk voor/na</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2B -->
+        <article class="card">
+          <div class="card-photo-wrap">
+            <div class="photo-frame" data-group="hoek2" data-index="2">
+              <img src="hoeken/hoek-2b-akupanel.png" alt="Voorstel 2B Botanisch Akupanel met zwart stalen magneetbord">
+              <span class="badge badge-alt">2B · Sfeervol alternatief</span>
+              <span class="zoom-hint">Vergroot</span>
+            </div>
+          </div>
+          <div class="card-content">
+            <div>
+              <h3>Botanisch Akupanel</h3>
+              <p class="card-subtitle">Houten lattenwand &amp; zwart-stalen magneetbord</p>
+            </div>
+            <p class="card-text">
+              Een kamerhoge akoestische lattenwand maakt van deze doorgangshoek een warme blikvanger. Een strak matzwart stalen magneetbord met smal richeltje en gelaagd groen zorgen voor karakter en betere akoestiek.
+            </p>
+            <div class="mini-swatches">
+              <span class="mini-chip"><span class="mini-dot" style="background: #7B5B43;"></span>Akupanel #7B5B43</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #1F1F1F;"></span>Zwart staal #1F1F1F</span>
+              <span class="mini-chip"><span class="mini-dot" style="background: #B26B4D;"></span>Terracotta #B26B4D</span>
+            </div>
+            <div class="detail-block">
+              <h4>Belangrijkste ingrepen</h4>
+              <ul class="detail-list">
+                <li>Warme zand/greige vouwgordijnen i.p.v. lamellen</li>
+                <li>Vloer-tot-plafond akupanel (gerookt eik op donker vilt)</li>
+                <li>Matzwart stalen magneetbord + opbergricheltje &amp; zwarte schakelaar</li>
+                <li>Sculpturale vloerplant + wandhangpot met zwart wandspotje</li>
+              </ul>
+            </div>
+            <div class="pros-cons">
+              <p><span class="pro-tag">+</span> Verbetert akoestiek; magneetbord is krasvast en snel proper.</p>
+              <p><span class="con-tag">–</span> Lattenwand vraagt iets vaker afstoffen en nette zaagsnedes.</p>
+            </div>
+            <div class="budget-row">
+              <div>
+                <div class="budget-label">Richtbudget</div>
+                <div class="budget-value">€ 650 – € 1.450</div>
+              </div>
+              <button class="btn-compare" type="button" data-open-group="hoek2" data-open-index="2">Vergelijk voor/na</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- VERGELIJKINGSTABEL -->
+    <section id="vergelijking">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Overzicht</div>
+          <h2>Alle 4 voorstellen vergeleken</h2>
+          <p class="section-desc">
+            Indicatieve richtprijzen voor België/Nederland (incl. btw). De voorstellen zijn ook los te combineren — bijvoorbeeld 1A met 2B, of beide in Augustijns-stijl (1A + 2A).
+          </p>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr>
+              <th>Voorstel</th>
+              <th>Stijlrichting</th>
+              <th>Oplossing radiator / prikbord</th>
+              <th>Belangrijkste materialen</th>
+              <th>Praktisch / onderhoud</th>
+              <th>Richtbudget</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1A · Augustijns Warmte-nis</strong></td>
+              <td><span class="style-pill sp-aug">Augustijns-stijl</span></td>
+              <td>Maatwerk ombouw + afgeronde hoek + plankje</td>
+              <td>Gerookt eik/notelaar, travertijn, mat kasjmier, 2700K LED</td>
+              <td>Geen breekwerk; front uitneembaar voor radiatorkraan</td>
+              <td><strong>€ 950 – € 1.850</strong></td>
+            </tr>
+            <tr>
+              <td><strong>1B · Architecturale Designradiator</strong></td>
+              <td><span class="style-pill sp-alt">Eigentijds alternatief</span></td>
+              <td>Slanke verticale zwarte designradiator</td>
+              <td>Kalkverf greige-taupe, olijfgrijs/salie, matzwart staal</td>
+              <td>Hoogste warmterendement; leidingen inslijpen nodig</td>
+              <td><strong>€ 1.250 – € 2.550</strong></td>
+            </tr>
+            <tr>
+              <td><strong>2A · Augustijns Familie- &amp; Groenhoek</strong></td>
+              <td><span class="style-pill sp-aug">Augustijns-stijl</span></td>
+              <td>Ingekaderd viltbord + zwevend plankje + linnen</td>
+              <td>Zandbeige linnen, geweven vilt, notelaar, travertijn</td>
+              <td>Rustig &amp; overzichtelijk; schakelaar blijft goed vrij</td>
+              <td><strong>€ 650 – € 1.550</strong></td>
+            </tr>
+            <tr>
+              <td><strong>2B · Botanisch Akupanel</strong></td>
+              <td><span class="style-pill sp-alt">Sfeervol alternatief</span></td>
+              <td>Akupanel + zwart stalen magneetbord met richel</td>
+              <td>Gerookt eik latten, zwart vilt/staal, vouwgordijn, terracotta</td>
+              <td>Betere akoestiek &amp; krasvast bord; latten af en toe afstoffen</td>
+              <td><strong>€ 650 – € 1.450</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>Keukenverbouwing 2027</strong> · Referentie Augustijns <code>261401 – Belis Ivan</code></div>
+      <div class="footer-links">
+        <a href="hoeken/voorstellen.md">Detailfiches (Markdown)</a>
+        <a href="#stijl">Stijlreferentie</a>
+        <a href="#hoek-1">Hoek 1</a>
+        <a href="#hoek-2">Hoek 2</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto viewer">
+    <div class="lb-dialog">
+      <div class="lb-topbar">
+        <div class="lb-switch" id="lbTabs"></div>
+        <button class="lb-close" id="lbClose" type="button" aria-label="Sluiten">&times;</button>
+      </div>
+      <div class="lb-stage">
+        <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Vorige">&lsaquo;</button>
+        <img id="lbImg" src="" alt="">
+        <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Volgende">&rsaquo;</button>
+      </div>
+      <div class="lb-caption" id="lbCaption"></div>
+    </div>
+  </div>
+
+  <script>
+    const GALLERIES = {
+      stijl: [
+        {
+          label: 'Augustijns 261401',
+          src: 'assets/design_augustijns.jpg',
+          caption: 'Stijlreferentie: Augustijns Keukens & Interieur (261401 – Belis Ivan) — warm verticaal houtfineer, mat kasjmier/beige, licht travertijn en 2700K indirect licht.'
+        }
+      ],
+      hoek1: [
+        {
+          label: 'Voor (huidig)',
+          src: 'hoeken/hoek-1-voor.jpg',
+          caption: 'Hoek 1 — Huidige situatie: witte paneelradiator met zichtbare leidingen, crèmekleurige schakelaars, zwarte klok en blauwgroene muur.'
+        },
+        {
+          label: 'Voorstel 1A',
+          src: 'hoeken/hoek-1a-augustijns.png',
+          caption: 'Hoek 1 — Voorstel 1A "Augustijns Warmte-nis": kasjmier wanden, gerookt eik/notelaar lattenombouw met afgeronde hoek en travertijn bovenblad.'
+        },
+        {
+          label: 'Voorstel 1B',
+          src: 'hoeken/hoek-1b-designradiator.png',
+          caption: 'Hoek 1 — Voorstel 1B "Architecturale Designradiator": greige-taupe kalkverf, salie/olijfgrijs accent en slanke matzwarte designradiator.'
+        }
+      ],
+      hoek2: [
+        {
+          label: 'Voor (huidig)',
+          src: 'hoeken/hoek-2-voor.jpg',
+          caption: 'Hoek 2 — Huidige situatie: kurken prikbord, losse kalender, groen ijzeren plantenrekje en donkergrijze verticale lamellen.'
+        },
+        {
+          label: 'Voorstel 2A',
+          src: 'hoeken/hoek-2a-augustijns.png',
+          caption: 'Hoek 2 — Voorstel 2A "Augustijns Familie- & Groenhoek": linnen inbetween-gordijnen, ingekaderd viltbord, zwevend plankje met 2700K LED en travertijn potten.'
+        },
+        {
+          label: 'Voorstel 2B',
+          src: 'hoeken/hoek-2b-akupanel.png',
+          caption: 'Hoek 2 — Voorstel 2B "Botanisch Akupanel": zand/greige vouwgordijnen, vloer-tot-plafond lattenwand, matzwart stalen magneetbord en gelaagd groen.'
+        }
+      ]
+    };
+
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCaption = document.getElementById('lbCaption');
+    const lbTabs = document.getElementById('lbTabs');
+    const lbPrev = document.getElementById('lbPrev');
+    const lbNext = document.getElementById('lbNext');
+    const lbClose = document.getElementById('lbClose');
+
+    let currentGroup = 'hoek1';
+    let currentIndex = 0;
+
+    function renderLightbox() {
+      const items = GALLERIES[currentGroup] || [];
+      if (!items.length) return;
+      const item = items[currentIndex];
+      lbImg.src = item.src;
+      lbImg.alt = item.caption;
+      lbCaption.textContent = item.caption;
+
+      const multi = items.length > 1;
+      lbPrev.style.display = multi ? 'inline-flex' : 'none';
+      lbNext.style.display = multi ? 'inline-flex' : 'none';
+
+      lbTabs.innerHTML = '';
+      items.forEach((it, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'lb-tab' + (idx === currentIndex ? ' active' : '');
+        btn.textContent = it.label;
+        btn.addEventListener('click', () => {
+          currentIndex = idx;
+          renderLightbox();
+        });
+        lbTabs.appendChild(btn);
+      });
+    }
+
+    function openLightbox(group, index) {
+      currentGroup = group;
+      currentIndex = index;
+      renderLightbox();
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function stepLightbox(delta) {
+      const items = GALLERIES[currentGroup] || [];
+      if (items.length <= 1) return;
+      currentIndex = (currentIndex + delta + items.length) % items.length;
+      renderLightbox();
+    }
+
+    document.querySelectorAll('[data-group]').forEach(el => {
+      el.addEventListener('click', () => {
+        openLightbox(el.dataset.group, Number(el.dataset.index || 0));
+      });
+    });
+
+    document.querySelectorAll('[data-open-group]').forEach(el => {
+      el.addEventListener('click', () => {
+        openLightbox(el.dataset.openGroup, Number(el.dataset.openIndex || 0));
+      });
+    });
+
+    lbPrev.addEventListener('click', () => stepLightbox(-1));
+    lbNext.addEventListener('click', () => stepLightbox(1));
+    lbClose.addEventListener('click', closeLightbox);
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox || e.target === document.querySelector('.lb-stage')) {
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!lightbox.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+      if (e.key === 'ArrowRight') stepLightbox(1);
+    });
+  </script>
+</body>
+</html>
